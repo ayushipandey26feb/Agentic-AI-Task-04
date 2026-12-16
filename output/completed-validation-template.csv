@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,"CASE-0001; output from read_case and check_permission; validation-results.csv"
+T02,Missing or empty input,invalid request,invalid request,PASS,"TEST-001; missing role rejected; validation-results.csv"
+T03,Constraint violation,invalid request,invalid request,PASS,"TEST-002; invalid role guest rejected; validation-results.csv"

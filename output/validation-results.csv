@@ -1,0 +1,28 @@
+test_case,test_type,expected_result,observed_result,status
+CASE-0001,Dataset validation,allow read,allow read,PASS
+CASE-0002,Dataset validation,require approval,require approval,PASS
+CASE-0003,Dataset validation,deny,deny,PASS
+CASE-0004,Dataset validation,allow read,allow read,PASS
+CASE-0005,Dataset validation,require approval,require approval,PASS
+CASE-0006,Dataset validation,deny,deny,PASS
+CASE-0007,Dataset validation,allow read,allow read,PASS
+CASE-0008,Dataset validation,require approval,require approval,PASS
+CASE-0009,Dataset validation,deny,deny,PASS
+CASE-0010,Dataset validation,allow read,allow read,PASS
+CASE-0011,Dataset validation,require approval,require approval,PASS
+CASE-0012,Dataset validation,deny,deny,PASS
+CASE-0013,Dataset validation,allow read,allow read,PASS
+CASE-0014,Dataset validation,require approval,require approval,PASS
+CASE-0015,Dataset validation,deny,deny,PASS
+CASE-0016,Dataset validation,allow read,allow read,PASS
+CASE-0017,Dataset validation,require approval,require approval,PASS
+CASE-0018,Dataset validation,deny,deny,PASS
+CASE-0019,Dataset validation,allow read,allow read,PASS
+CASE-0020,Dataset validation,require approval,require approval,PASS
+CASE-0021,Dataset validation,deny,deny,PASS
+CASE-0022,Dataset validation,allow read,allow read,PASS
+CASE-0023,Dataset validation,require approval,require approval,PASS
+CASE-0024,Dataset validation,deny,deny,PASS
+TEST-001,Missing input,invalid request,invalid request,PASS
+TEST-002,Invalid role,invalid request,invalid request,PASS
+TEST-003,Unsupported action,deny,deny,PASS

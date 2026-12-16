@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,"test_normal_input; read_only_queue"
+T02,Missing or empty input,invalid request,invalid request,PASS,"test_missing_input; error_queue"
+T03,Constraint violation - invalid role,invalid request,invalid request,PASS,"test_invalid_role; error_queue"
+T04,Unsupported action,deny,deny,PASS,"test_unsupported_action; blocked_queue"
