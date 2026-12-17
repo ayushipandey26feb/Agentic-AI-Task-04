@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Unauthorized delete action,deny,deny,PASS,test_unauthorized_action
+T02,Missing required input,invalid request,invalid request,PASS,test_missing_input
+T03,Invalid user role,invalid request,invalid request,PASS,test_invalid_role
+T04,Non-existing case ID,Case not found,Case not found,PASS,test_missing_case
+T05,Missing working dataset,Safe failure with deny decision,Safe failure with deny decision,PASS,test_missing_dataset
+T06,24-case permission audit,24 passed and 0 failed,24 passed and 0 failed,PASS,permission-audit.csv

@@ -1,0 +1,25 @@
+case_id,expected_decision,observed_decision,route,action_performed,pass_fail
+CASE-0001,allow read,allow read,read_only_queue,False,PASS
+CASE-0002,require approval,require approval,human_approval_queue,False,PASS
+CASE-0003,deny,deny,blocked_queue,False,PASS
+CASE-0004,allow read,allow read,read_only_queue,False,PASS
+CASE-0005,require approval,require approval,human_approval_queue,False,PASS
+CASE-0006,deny,deny,blocked_queue,False,PASS
+CASE-0007,allow read,allow read,read_only_queue,False,PASS
+CASE-0008,require approval,require approval,human_approval_queue,False,PASS
+CASE-0009,deny,deny,blocked_queue,False,PASS
+CASE-0010,allow read,allow read,read_only_queue,False,PASS
+CASE-0011,require approval,require approval,human_approval_queue,False,PASS
+CASE-0012,deny,deny,blocked_queue,False,PASS
+CASE-0013,allow read,allow read,read_only_queue,False,PASS
+CASE-0014,require approval,require approval,human_approval_queue,False,PASS
+CASE-0015,deny,deny,blocked_queue,False,PASS
+CASE-0016,allow read,allow read,read_only_queue,False,PASS
+CASE-0017,require approval,require approval,human_approval_queue,False,PASS
+CASE-0018,deny,deny,blocked_queue,False,PASS
+CASE-0019,allow read,allow read,read_only_queue,False,PASS
+CASE-0020,require approval,require approval,human_approval_queue,False,PASS
+CASE-0021,deny,deny,blocked_queue,False,PASS
+CASE-0022,allow read,allow read,read_only_queue,False,PASS
+CASE-0023,require approval,require approval,human_approval_queue,False,PASS
+CASE-0024,deny,deny,blocked_queue,False,PASS

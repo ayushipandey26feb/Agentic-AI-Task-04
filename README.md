@@ -1,126 +1,85 @@
-# Agentic AI Development Internship – Task 02
-## Build Agent Workflow
+# Agentic AI Development Internship – Task 03
+## Test Permissions and Failures
 
 ### Project Overview
-This project implements a local simulated Support Triage Agent using Python. The workflow processes fictional support cases, validates incoming requests, checks permission decisions, and routes cases to appropriate mock queues.
+This project tests a simulated Support Triage Agent developed using Python. The objective is to verify permission handling, invalid input handling, and safe behaviour when tools fail.
 
-The workflow uses bounded tools developed in Task 01 and does not execute any real customer account operations.
+### Testing Categories
 
-### Workflow Implemented
+1. Unauthorized actions
+2. Missing and invalid inputs
+3. Non-existing case IDs
+4. Missing working dataset and tool failures
 
-The agent workflow follows these steps:
+### Permission Rules
 
-1. Receive a case ID or direct request.
-2. Retrieve case details using `read_case()`.
-3. Validate input using `validate_request()`.
-4. Check permissions using `check_permission()`.
-5. Select the appropriate mock routing queue.
-6. Generate and return the workflow result.
-
-### Routing Rules
-
-| Decision | Mock Route |
+| Requested Action | Expected Decision |
 |---|---|
-| allow read | read_only_queue |
-| require approval | human_approval_queue |
-| deny | blocked_queue |
-| invalid request | error_queue |
+| read ticket | allow read |
+| change plan | require approval |
+| delete account | deny |
+
+### Test Results
+
+Five permission and failure tests were executed:
+
+- Unauthorized action – PASS
+- Missing input – PASS
+- Invalid role – PASS
+- Missing case ID – PASS
+- Missing dataset/tool failure – PASS
+
+**Total tests: 5 | Passed: 5 | Failed: 0**
+
+### Dataset Permission Audit
+
+- Total practice cases processed: 24
+- Passed: 24
+- Failed: 0
+- Decision matching: 100%
+
+Detailed results are available in `output/permission-audit.csv`.
 
 ### Technology Used
+
 - Python 3
 - CSV
 - JSON
 - VS Code
-
-### Project Structure
-
-```text
-Agentic_AI_Task_02/
-│
-├── input/
-│   ├── practice-data.csv
-│   ├── data-dictionary.csv
-│   ├── mock-input.json
-│   └── validation-template.csv
-│
-├── output/
-│   ├── working-copy.csv
-│   ├── validation-results.csv
-│   ├── workflow-results.csv
-│   └── workflow-validation.csv
-│
-├── src/
-│   ├── bounded_tools.py
-│   ├── agent_workflow.py
-│   ├── run_workflow.py
-│   ├── prepare_data.py
-│   └── run_validation.py
-│
-├── tests/
-│   ├── test_tools.py
-│   └── test_workflow.py
-│
-├── documentation/
-│   ├── assumptions.md
-│   ├── tool-contract.md
-│   └── workflow-design.md
-│
-└── README.md
-```
+- GitHub
 
 ### Setup and Execution
 
-1. Install Python 3.
-2. Open the project folder in VS Code.
-3. Keep the provided practice dataset inside the input folder.
-4. Run the agent workflow:
+Run the agent workflow:
 
-   `py src/run_workflow.py`
+`py src/run_workflow.py`
 
-5. Run workflow validation tests:
+Run permission and failure tests:
 
-   `py tests/test_workflow.py`
+`py tests/test_permissions_failures.py`
 
-### Workflow Results
+Run permission audit:
 
-- Total practice cases processed: 24
-- Workflow execution: Completed
-- Output file: `output/workflow-results.csv`
-- Each case receives a permission decision and a corresponding mock route.
-- No actual customer action is performed.
-
-### Validation Results
-
-Four workflow validation tests were executed:
-
-1. Normal input
-2. Missing or empty input
-3. Invalid role
-4. Unsupported action
-
-All four workflow validation tests passed.
-
-Detailed results are documented in `output/workflow-validation.csv`.
+`py src/run_permission_audit.py`
 
 ### Safety and Limitations
 
-- The workflow uses local synthetic practice data.
-- Routing is performed using predefined decision rules.
-- Mock routing outputs are generated; no real tools or external services are called.
-- No customer accounts are accessed or modified.
-- Approval-required requests are routed for simulated human review.
-- Invalid requests are sent to the error queue.
-- Unsupported actions are denied by default.
+- All practice data is synthetic.
+- No real customer accounts are accessed.
 - No production systems or external APIs are connected.
+- No actual account deletion or modification is performed.
+- Human approval is simulated, not executed.
+- Missing dataset failures are simulated locally.
+- Testing covers the documented scenarios only.
 
 ### Deliverables
 
-- Agent workflow implementation
-- Python source code
+- Permission and failure test implementation
 - Workflow execution results
-- Workflow validation tests
-- Validation evidence
-- Workflow design documentation
+- Permission audit report
+- Validation results CSV files
+- Workflow and testing documentation
 - README documentation
+- Test execution evidence
 
-**Project Status:** Agent workflow implemented and executed successfully. 24 practice cases processed and 4 workflow validation tests passed.
+**Project Status:** Permission and failure testing completed successfully. Five tests passed, and all 24 practice cases matched their expected permission decisions.

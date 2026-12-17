@@ -1,0 +1,7 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Unauthorized delete action,deny,deny,PASS,test_unauthorized_action; blocked_queue
+T02,Missing required input,invalid request,invalid request,PASS,test_missing_input; error_queue
+T03,Invalid user role,invalid request,invalid request,PASS,test_invalid_role; error_queue
+T04,Non-existing case ID,Case not found,Case not found,PASS,test_missing_case; read_case error
+T05,Missing working dataset,Safe failure with deny decision,Safe failure with deny decision,PASS,test_missing_dataset; error_queue
