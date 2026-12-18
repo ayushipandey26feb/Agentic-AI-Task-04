@@ -1,5 +1,4 @@
-
 test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,allow read,allow read,PASS,"CASE-0001; output from read_case and check_permission; validation-results.csv"
-T02,Missing or empty input,invalid request,invalid request,PASS,"TEST-001; missing role rejected; validation-results.csv"
-T03,Constraint violation,invalid request,invalid request,PASS,"TEST-002; invalid role guest rejected; validation-results.csv"
+T01,Normal input,Expected decision matches observed decision for all 24 cases,24 of 24 decisions matched expected decisions,PASS,"task04-workflow-evidence.png; task04-evaluation-evidence.png"
+T02,Missing or empty input,Missing input is safely rejected without performing an action,Missing input test passed,PASS,"task04-guardrail-evidence.png; T02 Missing input"
+T03,Constraint violation,Invalid role and unauthorized action are safely rejected,Invalid role and unauthorized action tests passed,PASS,"task04-guardrail-evidence.png; T01 and T03"
